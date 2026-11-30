@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Article freshness audit of all 123 live articles, with findings ranked by severity (`docs/reports/article-freshness-audit-2026-09.md`).
+
+### Changed
+
+- Article humanizer command rewritten: clearer input rules, a per-article log, and a shorter final report.
+
 ## [1.0.0] - 2025-12-02
 
 ### Added

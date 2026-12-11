@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Article freshness audit of all 123 live articles, with findings ranked by severity (`docs/reports/article-freshness-audit-2026-09.md`).
 
+### Fixed
+
+- Article hero images stayed invisible (opacity 0) because the page-load event they wait for never fires since the page-transition router was removed. The same event drives the table of contents, header, carousel, share buttons and comparison tables, so those start up again too.
+
 ### Changed
 
 - Article humanizer command rewritten: clearer input rules, a per-article log, and a shorter final report.

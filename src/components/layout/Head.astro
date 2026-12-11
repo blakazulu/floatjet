@@ -89,6 +89,14 @@ const canonical = canonicalUrl || new URL(Astro.url.pathname, "https://floatjet.
   <!-- Optional public-site analytics, loaded only after consent. -->
   <script is:inline src="/analytics.js" defer></script>
 
+  <!-- The View Transitions router was removed, so Astro never fires astro:page-load.
+       Many components init on that event; fire it once when the DOM is ready. -->
+  <script is:inline>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.dispatchEvent(new Event('astro:page-load'));
+    });
+  </script>
+
   <!-- Loading indicator for page transitions -->
   <LoadingIndicator color="var(--color-coral)" height="4px"/>
 </head>
